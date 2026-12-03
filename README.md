@@ -4,11 +4,24 @@
   <img src="assets/css/PVE%20Manager%20for%20Proxmox.jpg" width="100%" alt="PVE Manager for Proxmox Banner" />
   <h3>A modern, fast, and privacy-focused Android client for Proxmox VE &amp; Proxmox Backup Server (PBS).</h3>
   <p>
+    🌐 <a href="https://teahache.github.io/PVE-Manager/"><strong>Official Website</strong></a>
+    &nbsp;•&nbsp;
+    📝 <a href="https://github.com/teahache/PVE-Manager/releases"><strong>Release Notes</strong></a>
+    &nbsp;•&nbsp;
+    🐛 <a href="https://github.com/teahache/PVE-Manager/issues"><strong>Report an Issue</strong></a>
+  </p>
+  <p>
     <a href="https://play.google.com/store/apps/details?id=com.pvemanager.proxmox">
       <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="58" alt="Get it on Google Play" />
     </a>
   </p>
   <p>
+    <a href="https://teahache.github.io/PVE-Manager/">
+      <img src="https://img.shields.io/badge/Website-PVE%20Manager-2EA44F?logo=githubpages&amp;logoColor=white" alt="PVE Manager Official Website" />
+    </a>
+    <a href="https://github.com/teahache/PVE-Manager/releases">
+      <img src="https://img.shields.io/github/v/release/teahache/PVE-Manager?label=Release%20Notes&amp;logo=github&amp;color=24292F" alt="Latest Release Notes on GitHub" />
+    </a>
     <a href="https://play.google.com/store/apps/details?id=com.pvemanager.proxmox">
       <img src="https://img.shields.io/badge/Google%20Play-v1.7.0.2-orange?logo=google-play&amp;logoColor=white" alt="Google Play Version" />
     </a>
@@ -29,6 +42,18 @@
 **PVE Manager for Proxmox** allows system administrators, DevOps engineers, and homelab enthusiasts to monitor, control, and troubleshoot their Proxmox VE and Proxmox Backup Server infrastructures directly from Android phones, foldables, and tablets.
 
 Designed for speed, reliability, and security, PVE Manager delivers a native **Material 3** experience with a **100% direct client-to-server** architecture—no intermediary servers, no cloud accounts, and no tracking. You can even explore the entire interface immediately using the built-in **Demo Mode** before adding your own servers.
+
+---
+
+## 📸 Screenshots
+
+| **Dashboard** | **VMs & LXC Containers** | **Network & Bridges** | **Storage & Disks** |
+| :---: | :---: | :---: | :---: |
+| [![PVE Manager for Proxmox Android Dashboard — Live CPU, RAM, GPU VRAM, Swap & Disk Monitoring](https://play-lh.googleusercontent.com/sXv_cJlCKY6F1581tJ46KLoZgVT-TYs2lUrs_DZGvuz8SHASHj3nc54IvVIDslVx3KteLV7HNKkuirjgL7xGQt4=w600)](https://play-lh.googleusercontent.com/sXv_cJlCKY6F1581tJ46KLoZgVT-TYs2lUrs_DZGvuz8SHASHj3nc54IvVIDslVx3KteLV7HNKkuirjgL7xGQt4=w2560-h1440) | [![Proxmox VE Virtual Machines (QEMU) and LXC Containers Management on Android](https://play-lh.googleusercontent.com/uoRe0uKhdD0yOXXhEfJna1kG2LOYODHjm5MFzD0CskAHrtuFj9kykiDEwzVb8HM3uqaQOwqgGUI2m-7gH2uTnxg=w600)](https://play-lh.googleusercontent.com/uoRe0uKhdD0yOXXhEfJna1kG2LOYODHjm5MFzD0CskAHrtuFj9kykiDEwzVb8HM3uqaQOwqgGUI2m-7gH2uTnxg=w2560-h1440) | [![Proxmox VE Network Configuration, Linux Bridges, Physical NICs and Guest IP Interconnections on Android](https://play-lh.googleusercontent.com/ZqbpmKT2xk5yfpeYWN1a30xF8qXa7EgO5gQ1eji9AOL_sHrY3f8Qt5hDt1p_aDX8FjowhmSy8KydITyyRgl0pA=w600)](https://play-lh.googleusercontent.com/ZqbpmKT2xk5yfpeYWN1a30xF8qXa7EgO5gQ1eji9AOL_sHrY3f8Qt5hDt1p_aDX8FjowhmSy8KydITyyRgl0pA=w2560-h1440) | [![Proxmox VE Storage and Disks Overview — Local, LVM-Thin, NFS and PBS Datastores on Android](https://play-lh.googleusercontent.com/1VZGMCGz5BZ-33IBMFijjDDo4hQhV43jBoC80yuXZViB4N8fP7MbuOeepTx2YME0kJL4DIUYJSpVRRYADWExvw=w600)](https://play-lh.googleusercontent.com/1VZGMCGz5BZ-33IBMFijjDDo4hQhV43jBoC80yuXZViB4N8fP7MbuOeepTx2YME0kJL4DIUYJSpVRRYADWExvw=w2560-h1440) |
+| **Proxmox Backup Server (PBS)** | **Metrics & Charts** | **SSH Node Shell** | **Home Screen Widget** |
+| [![Proxmox Backup Server (PBS) Manager on Android — Datastores, Backup History and VZDump Jobs](https://play-lh.googleusercontent.com/XRGAIKALRP1DHWS4v922LoY7c9TYkox_s6m8cVjFeFdQ-Gyg1d1QbYvhFZQH4w7-JYZbabxOiOMIn2UxWoAEDA=w600)](https://play-lh.googleusercontent.com/XRGAIKALRP1DHWS4v922LoY7c9TYkox_s6m8cVjFeFdQ-Gyg1d1QbYvhFZQH4w7-JYZbabxOiOMIn2UxWoAEDA=w2560-h1440) | [![Proxmox Node CPU Details, Load Average and Interactive Historical Metrics Chart on Android](https://play-lh.googleusercontent.com/Kh3GcCssAW3sV-ykRMYf99zoF44TyZ10fO9FU3KSGkCecFxNmY4_MbGvKSxoLEWDdCZBddLYBSjR3TnIm9by9Gk=w600)](https://play-lh.googleusercontent.com/Kh3GcCssAW3sV-ykRMYf99zoF44TyZ10fO9FU3KSGkCecFxNmY4_MbGvKSxoLEWDdCZBddLYBSjR3TnIm9by9Gk=w2560-h1440) | [![Proxmox VE Native SSH Terminal and Node Shell with Custom Key Bar on Android](https://play-lh.googleusercontent.com/0RTOBJlCke2Z2LQb5lHs7Vam05iQaTXIvfbb1FZbOG-tDADPwtsjyyJ4RJdmSJF3zW-XXgw4sDwd1aWG57ZWDg=w600)](https://play-lh.googleusercontent.com/0RTOBJlCke2Z2LQb5lHs7Vam05iQaTXIvfbb1FZbOG-tDADPwtsjyyJ4RJdmSJF3zW-XXgw4sDwd1aWG57ZWDg=w2560-h1440) | [![PVE Manager Android Home Screen Widget — Live Proxmox Cluster Metrics and Quick Actions](https://play-lh.googleusercontent.com/5I-bRvi2d6C7DmpmFNbh8bSPu-mCyAyWtbA0g-mrYjwWnB5kQDVLQ_pqi7cYPXsKZ06izjzlQwEOrFgKmObz=w600)](https://play-lh.googleusercontent.com/5I-bRvi2d6C7DmpmFNbh8bSPu-mCyAyWtbA0g-mrYjwWnB5kQDVLQ_pqi7cYPXsKZ06izjzlQwEOrFgKmObz=w2560-h1440) |
+
+*Click any screenshot to view in full resolution.*
 
 ---
 
@@ -123,6 +148,30 @@ Manage compute, storage, networking, and backups from a single app:
 
 ---
 
+## 📝 Release Notes & Changelog
+
+Stay up to date with every new feature, UI improvement, and bug fix published for **PVE Manager for Proxmox**:
+
+* 🚀 **[View Latest Release](https://github.com/teahache/PVE-Manager/releases/latest)** — See what's new in the most recent version.
+* 📋 **[Full Release Notes & Changelog History](https://github.com/teahache/PVE-Manager/releases)** — Browse all past versions and detailed changelogs on GitHub Releases.
+
+---
+
+## ❓ Frequently Asked Questions
+
+* **Does PVE Manager support both Proxmox VE and Proxmox Backup Server (PBS)?**  
+  Yes. You can manage Proxmox VE clusters, nodes, QEMU VMs, LXC containers, storage, SDN, and firewalls alongside Proxmox Backup Server datastores, snapshots, and scheduled jobs from a single Android app.
+* **Does it require a cloud account or third-party relay server?**  
+  No. PVE Manager uses a 100% direct client-to-server architecture. Your credentials, API tokens, and SSH keys stay encrypted locally on your Android device.
+* **Does it work with self-signed SSL certificates and Cloudflare Zero Trust?**  
+  Yes. Built-in TLS certificate fingerprint pinning lets you securely connect to self-signed Proxmox hosts, and custom Cloudflare Access headers are supported out of the box.
+* **Can I open VM/LXC consoles and an SSH shell from Android?**  
+  Yes. The app includes a native SSH terminal (with custom command keys and AZERTY/QWERTY support) as well as xterm.js, noVNC, and SPICE consoles.
+* **Is there a free tier or subscription?**  
+  You can test the full interface with the built-in Demo Mode, manage 1 Proxmox VE server forever for free, or unlock all Pro features permanently with a single one-time purchase—no recurring subscription.
+
+---
+
 ## 🔒 Security, Privacy & Terms
 
 For full details regarding terms of use and how permissions and data are handled, please review our [Privacy Policy](PRIVACY_POLICY.md) and [Terms of Service](TERMS_OF_SERVICE.md).
@@ -142,7 +191,10 @@ For full details regarding terms of use and how permissions and data are handled
 
 ## 🤝 Feedback & Support
 
-* Questions, bug reports, or feature requests? Contact the developer directly: [pve_manager@etik.com](mailto:pve_manager@etik.com)
+* 🌐 **Official Website:** [PVE Manager for Proxmox](https://teahache.github.io/PVE-Manager/)
+* 📦 **Changelog & Releases:** [GitHub Releases](https://github.com/teahache/PVE-Manager/releases)
+* 🐛 **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/teahache/PVE-Manager/issues)
+* ✉️ **Direct Contact:** [pve_manager@etik.com](mailto:pve_manager@etik.com)
 
 <div align="center">
   <em>Developed with ❤️ for the self-hosted and homelab community.</em>

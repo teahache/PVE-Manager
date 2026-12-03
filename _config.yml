@@ -3,6 +3,13 @@ title: PVE Manager - Proxmox VE & PBS Android Client
 description: Modern, privacy-focused Android client for Proxmox VE & Proxmox Backup Server
 url: "https://pve-manager.auzanneau.fr"
 baseurl: ""
+lang: en
+
+social:
+  name: PVE Manager for Proxmox
+  links:
+    - https://github.com/teahache/PVE-Manager
+    - https://play.google.com/store/apps/details?id=com.pvemanager.proxmox
 
 plugins:
   - jekyll-seo-tag

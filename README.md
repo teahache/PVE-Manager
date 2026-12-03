@@ -4,7 +4,7 @@
   <img src="assets/css/PVE%20Manager%20for%20Proxmox.jpg" width="100%" alt="PVE Manager for Proxmox Banner" />
   <h3>A modern, fast, and privacy-focused Android client for Proxmox VE &amp; Proxmox Backup Server (PBS).</h3>
   <p>
-    🌐 <a href="https://teahache.github.io/PVE-Manager/"><strong>Official Website</strong></a>
+    🌐 <a href="https://pve-manager.auzanneau.fr/"><strong>Official Website</strong></a>
     &nbsp;•&nbsp;
     📝 <a href="https://github.com/teahache/PVE-Manager/releases"><strong>Release Notes</strong></a>
     &nbsp;•&nbsp;
@@ -16,7 +16,7 @@
     </a>
   </p>
   <p>
-    <a href="https://teahache.github.io/PVE-Manager/">
+    <a href="https://pve-manager.auzanneau.fr/">
       <img src="https://img.shields.io/badge/Website-PVE%20Manager-2EA44F?logo=githubpages&amp;logoColor=white" alt="PVE Manager Official Website" />
     </a>
     <a href="https://github.com/teahache/PVE-Manager/releases">
@@ -191,7 +191,7 @@ For full details regarding terms of use and how permissions and data are handled
 
 ## 🤝 Feedback & Support
 
-* 🌐 **Official Website:** [PVE Manager for Proxmox](https://teahache.github.io/PVE-Manager/)
+* 🌐 **Official Website:** [PVE Manager for Proxmox](https://pve-manager.auzanneau.fr/)
 * 📦 **Changelog & Releases:** [GitHub Releases](https://github.com/teahache/PVE-Manager/releases)
 * 🐛 **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/teahache/PVE-Manager/issues)
 * ✉️ **Direct Contact:** [pve_manager@etik.com](mailto:pve_manager@etik.com)

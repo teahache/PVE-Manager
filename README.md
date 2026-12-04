@@ -23,7 +23,7 @@
       <img src="https://img.shields.io/github/v/release/teahache/PVE-Manager?label=Release%20Notes&amp;logo=github&amp;color=24292F" alt="Latest Release Notes on GitHub" />
     </a>
     <a href="https://play.google.com/store/apps/details?id=com.pvemanager.proxmox">
-      <img src="https://img.shields.io/badge/Google%20Play-v1.7.1-orange?logo=google-play&amp;logoColor=white" alt="Google Play Version" />
+      <img src="https://img.shields.io/badge/Google%20Play-v1.7.2-orange?logo=google-play&amp;logoColor=white" alt="Google Play Version" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Android%207.0%2B%20(API%2024%2B)-brightgreen?logo=android&amp;logoColor=white" alt="Android Version" />
     <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin" />
@@ -91,7 +91,7 @@ Manage compute, storage, networking, and backups from a single app:
 * **Material 3 & Adaptive Layouts:** Light/dark themes, two-pane list-detail views for Guests and Storage on tablets and foldables, and a customizable Dashboard edit mode.
 * **Offline Cache Mode:** Browse cached cluster, node, and guest snapshots when your server is temporarily unreachable.
 * **Biometric Security:** Protect the app with Fingerprint or Face Unlock and configurable auto-lock timeout.
-* **11 Languages Supported:** English, Français, Español, Deutsch, Português (Brasil), Italiano, Polski, Türkçe, Русский, 日本語, and 中文.
+* **17 Languages Supported:** English, العربية, Dansk, Deutsch, Español, Suomi, Français, हिन्दी, Magyar, Italiano, 日本語, 한국어, Polski, Português (Brasil), Русский, Türkçe, and 中文.
 
 ---
 

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22",
+  "virtioWinIsoUrl": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso",
+  "virtioWinFilename": "virtio-win.iso",
+  "items": [
+    {
+      "id": "ubuntu-24.04",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "Ubuntu Server 24.04.5 LTS (Noble)",
+      "version": "24.04.5 LTS",
+      "filenameTemplate": "ubuntu-24.04.5-live-server-amd64.iso",
+      "urlTemplate": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5-live-server-amd64.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "ubuntu-22.04",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "Ubuntu Server 22.04.5 LTS (Jammy)",
+      "version": "22.04.5 LTS",
+      "filenameTemplate": "ubuntu-22.04.5-live-server-amd64.iso",
+      "urlTemplate": "https://releases.ubuntu.com/22.04/ubuntu-22.04.5-live-server-amd64.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "debian-12",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "Debian 12 (Bookworm) Netinst",
+      "version": "12.15.0",
+      "filenameTemplate": "debian-12.15.0-amd64-netinst.iso",
+      "urlTemplate": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-cd/debian-12.15.0-amd64-netinst.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "debian-13",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "Debian 13 (Trixie) Netinst",
+      "version": "13.7.0",
+      "filenameTemplate": "debian-13.7.0-amd64-netinst.iso",
+      "urlTemplate": "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "rocky-9",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "Rocky Linux 9 Minimal",
+      "version": "9.8",
+      "filenameTemplate": "Rocky-9-latest-x86_64-minimal.iso",
+      "urlTemplate": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "almalinux-9",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "AlmaLinux 9 Minimal",
+      "version": "9.8",
+      "filenameTemplate": "AlmaLinux-9-latest-x86_64-minimal.iso",
+      "urlTemplate": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9-latest-x86_64-minimal.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "fedora-41",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "Fedora Server 41 Netinst",
+      "version": "41",
+      "filenameTemplate": "Fedora-Server-netinst-x86_64-41-1.4.iso",
+      "urlTemplate": "https://download.fedoraproject.org/pub/fedora/linux/releases/41/Server/x86_64/iso/Fedora-Server-netinst-x86_64-41-1.4.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "opensuse-15.6",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "openSUSE Leap 15.6 Netinst",
+      "version": "15.6",
+      "filenameTemplate": "openSUSE-Leap-15.6-NET-x86_64-Current.iso",
+      "urlTemplate": "https://download.opensuse.org/distribution/leap/15.6/iso/openSUSE-Leap-15.6-NET-x86_64-Current.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "archlinux",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "Arch Linux Latest",
+      "version": "Rolling",
+      "filenameTemplate": "archlinux-x86_64.iso",
+      "urlTemplate": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-x86_64.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "alpine-3.20",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "Alpine Linux 3.20 Virtual",
+      "version": "3.20.3",
+      "filenameTemplate": "alpine-virt-3.20.3-x86_64.iso",
+      "urlTemplate": "https://dl-cdn.alpinelinux.org/alpine/v3.20/releases/x86_64/alpine-virt-3.20.3-x86_64.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "win11-24h2",
+      "family": "windows",
+      "osType": "win11",
+      "displayName": "Microsoft Windows 11 (24H2 x64)",
+      "version": "24H2",
+      "filenameTemplate": "Win11_24H2_{lang}_x64.iso",
+      "urlTemplate": "https://software-static.download.prss.microsoft.com/dbazure/888969d5-f34g-4e03-ac9d-1f9786c66749/26100.1742.240906-0331.ge_release_svc_refresh_CLIENTENTERPRISEEVAL_OEMRET_x64FRE_{lang}.iso",
+      "supportsLanguageSelection": true
+    },
+    {
+      "id": "win10-22h2",
+      "family": "windows",
+      "osType": "win10",
+      "displayName": "Microsoft Windows 10 (22H2 x64)",
+      "version": "22H2",
+      "filenameTemplate": "Win10_22H2_{lang}_x64.iso",
+      "urlTemplate": "https://software-static.download.prss.microsoft.com/dbazure/988969d5-f34g-4e03-ac9d-1f9786c66750/19045.2006.220908-0225.22h2_release_svc_refresh_CLIENTENTERPRISEEVAL_OEMRET_x64FRE_{lang}.iso",
+      "supportsLanguageSelection": true
+    },
+    {
+      "id": "winserver-2025",
+      "family": "windows",
+      "osType": "win11",
+      "displayName": "Windows Server 2025 Standard/Datacenter (x64)",
+      "version": "2025",
+      "filenameTemplate": "Windows_Server_2025_{lang}_x64.iso",
+      "urlTemplate": "https://software-static.download.prss.microsoft.com/dbazure/888969d5-f34g-4e03-ac9d-1f9786c66749/26100.1742.240906-0331.ge_release_svc_refresh_SERVER_EVAL_x64FRE_{lang}.iso",
+      "supportsLanguageSelection": true
+    },
+    {
+      "id": "winserver-2022",
+      "family": "windows",
+      "osType": "win11",
+      "displayName": "Windows Server 2022 Standard/Datacenter (x64)",
+      "version": "2022",
+      "filenameTemplate": "Windows_Server_2022_{lang}_x64.iso",
+      "urlTemplate": "https://software-download.microsoft.com/download/sg/20348.169.210806-2348.fe_release_svc_refresh_SERVER_EVAL_x64FRE_{lang}.iso",
+      "supportsLanguageSelection": true
+    },
+    {
+      "id": "winserver-2019",
+      "family": "windows",
+      "osType": "win10",
+      "displayName": "Windows Server 2019 Standard/Datacenter (x64)",
+      "version": "2019",
+      "filenameTemplate": "Windows_Server_2019_{lang}_x64.iso",
+      "urlTemplate": "https://software-download.microsoft.com/download/pr/17763.1.180914-1434.rs5_release_SERVER_EVAL_x64FRE_{lang}.iso",
+      "supportsLanguageSelection": true
+    },
+    {
+      "id": "proxmox-ve-9.2",
+      "family": "appliance",
+      "osType": "l26",
+      "displayName": "Proxmox VE 9.2 ISO Installer",
+      "version": "9.2-1",
+      "filenameTemplate": "proxmox-ve_9.2-1.iso",
+      "urlTemplate": "https://enterprise.proxmox.com/iso/proxmox-ve_9.2-1.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "proxmox-ve-8.4",
+      "family": "appliance",
+      "osType": "l26",
+      "displayName": "Proxmox VE 8.4 ISO Installer",
+      "version": "8.4-1",
+      "filenameTemplate": "proxmox-ve_8.4-1.iso",
+      "urlTemplate": "https://enterprise.proxmox.com/iso/proxmox-ve_8.4-1.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "proxmox-bs-4.2",
+      "family": "appliance",
+      "osType": "l26",
+      "displayName": "Proxmox Backup Server 4.2 ISO",
+      "version": "4.2-1",
+      "filenameTemplate": "proxmox-backup-server_4.2-1.iso",
+      "urlTemplate": "https://enterprise.proxmox.com/iso/proxmox-backup-server_4.2-1.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "proxmox-bs-3.4",
+      "family": "appliance",
+      "osType": "l26",
+      "displayName": "Proxmox Backup Server 3.4 ISO",
+      "version": "3.4-1",
+      "filenameTemplate": "proxmox-backup-server_3.4-1.iso",
+      "urlTemplate": "https://enterprise.proxmox.com/iso/proxmox-backup-server_3.4-1.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "truenas-scale-24.10",
+      "family": "appliance",
+      "osType": "l26",
+      "displayName": "TrueNAS SCALE 24.10 (ElectricEel)",
+      "version": "24.10.2",
+      "filenameTemplate": "TrueNAS-SCALE-24.10.2.iso",
+      "urlTemplate": "https://download.truenas.com/TrueNAS-SCALE-ElectricEel/24.10.2/TrueNAS-SCALE-24.10.2.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "opnsense-24.7",
+      "family": "appliance",
+      "osType": "other",
+      "displayName": "OPNsense Firewall (amd64 DVD)",
+      "version": "24.7",
+      "filenameTemplate": "OPNsense-24.7-dvd-amd64.iso.bz2",
+      "urlTemplate": "https://mirror.ams1.nl.leaseweb.net/opnsense/releases/24.7/OPNsense-24.7-dvd-amd64.iso.bz2",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "systemrescue-13",
+      "family": "appliance",
+      "osType": "l26",
+      "displayName": "SystemRescue Live Tool (amd64)",
+      "version": "13.02",
+      "filenameTemplate": "systemrescue-13.02-amd64.iso",
+      "urlTemplate": "https://fastly-cdn.system-rescue.org/releases/13.02/systemrescue-13.02-amd64.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "gparted-live",
+      "family": "appliance",
+      "osType": "l26",
+      "displayName": "GParted Live Partition Manager (amd64)",
+      "version": "1.8.1-6",
+      "filenameTemplate": "gparted-live-1.8.1-6-amd64.iso",
+      "urlTemplate": "https://downloads.sourceforge.net/gparted/gparted-live-1.8.1-6-amd64.iso",
+      "supportsLanguageSelection": false
+    },
+    {
+      "id": "clonezilla-live",
+      "family": "appliance",
+      "osType": "l26",
+      "displayName": "Clonezilla Live Disk Cloning (amd64)",
+      "version": "3.3.3-37",
+      "filenameTemplate": "clonezilla-live-3.3.3-37-amd64.iso",
+      "urlTemplate": "https://downloads.sourceforge.net/clonezilla/clonezilla-live-3.3.3-37-amd64.iso",
+      "supportsLanguageSelection": false
+    }
+  ]
+}

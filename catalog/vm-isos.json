@@ -1,9 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-30",
   "virtioWinIsoUrl": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso",
   "virtioWinFilename": "virtio-win.iso",
   "items": [
+    {
+      "id": "ubuntu-26.04",
+      "family": "linux",
+      "osType": "l26",
+      "displayName": "Ubuntu Server 26.04.1 LTS",
+      "version": "26.04.1 LTS",
+      "filenameTemplate": "ubuntu-26.04.1-live-server-amd64.iso",
+      "urlTemplate": "https://releases.ubuntu.com/26.04/ubuntu-26.04.1-live-server-amd64.iso",
+      "supportsLanguageSelection": false
+    },
     {
       "id": "ubuntu-24.04",
       "family": "linux",
@@ -65,13 +75,13 @@
       "supportsLanguageSelection": false
     },
     {
-      "id": "fedora-41",
+      "id": "fedora-45",
       "family": "linux",
       "osType": "l26",
-      "displayName": "Fedora Server 41 Netinst",
-      "version": "41",
-      "filenameTemplate": "Fedora-Server-netinst-x86_64-41-1.4.iso",
-      "urlTemplate": "https://download.fedoraproject.org/pub/fedora/linux/releases/41/Server/x86_64/iso/Fedora-Server-netinst-x86_64-41-1.4.iso",
+      "displayName": "Fedora Server 45 Netinst",
+      "version": "45",
+      "filenameTemplate": "Fedora-Server-netinst-x86_64-45-1.4.iso",
+      "urlTemplate": "https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Server/x86_64/iso/Fedora-Server-netinst-x86_64-45-1.4.iso",
       "supportsLanguageSelection": false
     },
     {
@@ -95,13 +105,13 @@
       "supportsLanguageSelection": false
     },
     {
-      "id": "alpine-3.20",
+      "id": "alpine-3.25",
       "family": "linux",
       "osType": "l26",
-      "displayName": "Alpine Linux 3.20 Virtual",
-      "version": "3.20.3",
-      "filenameTemplate": "alpine-virt-3.20.3-x86_64.iso",
-      "urlTemplate": "https://dl-cdn.alpinelinux.org/alpine/v3.20/releases/x86_64/alpine-virt-3.20.3-x86_64.iso",
+      "displayName": "Alpine Linux 3.25 Virtual",
+      "version": "3.25.1",
+      "filenameTemplate": "alpine-virt-3.25.1-x86_64.iso",
+      "urlTemplate": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso",
       "supportsLanguageSelection": false
     },
     {
@@ -155,13 +165,13 @@
       "supportsLanguageSelection": true
     },
     {
-      "id": "proxmox-ve-9.2",
+      "id": "proxmox-ve-9.3",
       "family": "appliance",
       "osType": "l26",
-      "displayName": "Proxmox VE 9.2 ISO Installer",
-      "version": "9.2-1",
-      "filenameTemplate": "proxmox-ve_9.2-1.iso",
-      "urlTemplate": "https://enterprise.proxmox.com/iso/proxmox-ve_9.2-1.iso",
+      "displayName": "Proxmox VE 9.3 ISO Installer",
+      "version": "9.3-1",
+      "filenameTemplate": "proxmox-ve_9.3-1.iso",
+      "urlTemplate": "https://enterprise.proxmox.com/iso/proxmox-ve_9.3-1.iso",
       "supportsLanguageSelection": false
     },
     {
@@ -205,13 +215,13 @@
       "supportsLanguageSelection": false
     },
     {
-      "id": "opnsense-24.7",
+      "id": "opnsense-26.7",
       "family": "appliance",
       "osType": "other",
-      "displayName": "OPNsense Firewall (amd64 DVD)",
-      "version": "24.7",
-      "filenameTemplate": "OPNsense-24.7-dvd-amd64.iso.bz2",
-      "urlTemplate": "https://mirror.ams1.nl.leaseweb.net/opnsense/releases/24.7/OPNsense-24.7-dvd-amd64.iso.bz2",
+      "displayName": "OPNsense Firewall 26.7 (amd64 DVD)",
+      "version": "26.7",
+      "filenameTemplate": "OPNsense-26.7-dvd-amd64.iso.bz2",
+      "urlTemplate": "https://mirror.ams1.nl.leaseweb.net/opnsense/releases/26.7/OPNsense-26.7-dvd-amd64.iso.bz2",
       "supportsLanguageSelection": false
     },
     {

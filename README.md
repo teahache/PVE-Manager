@@ -6,6 +6,8 @@
   <p>
     🌐 <a href="https://pve-manager.auzanneau.fr/"><strong>Official Website</strong></a>
     &nbsp;•&nbsp;
+    📖 <a href="https://pve-manager.auzanneau.fr/docs/"><strong>User Guide</strong></a>
+    &nbsp;•&nbsp;
     📝 <a href="https://github.com/teahache/PVE-Manager/releases"><strong>Release Notes</strong></a>
     &nbsp;•&nbsp;
     🐛 <a href="https://github.com/teahache/PVE-Manager/issues"><strong>Report an Issue</strong></a>
@@ -145,6 +147,18 @@ Manage compute, storage, networking, and backups from a single app:
 </a>
 
 *(Note: PVE Manager for Proxmox is proprietary closed-source software; standalone APKs and source code are not published on GitHub.)*
+
+---
+
+## 📖 User Guide & Documentation
+
+Step-by-step guides covering every workflow (with **Free vs Pro** comparisons):
+
+* 📚 **[User Guide Home (EN)](docs/index.md)** • **[Guide utilisateur (FR)](docs/fr/index.md)**
+* 🔌 **[1. Getting Started & Adding Servers](docs/getting-started-servers.md)** ([FR](docs/fr/getting-started-servers.md)) — API Tokens, 2FA, TLS pinning, SSH & Jump Host, Fallback/VPN routing, Cloudflare Zero Trust, mTLS, Wake-on-LAN.
+* 🖥️ **[2. Creating VMs (QEMU) & LXC Containers](docs/create-vm-lxc.md)** ([FR](docs/fr/create-vm-lxc.md)) — 8-step VM wizard, 6-step LXC wizard, Windows 11 & Docker recipes, live ISO/template downloads.
+* ⚙️ **[3. Resource Management](docs/resource-management.md)** ([FR](docs/fr/resource-management.md)) — CPU/RAM, disks (Resize & Move), LXC mounts, PCI/USB passthrough, Pending Changes, HA/Failover/Drain, ZFS/Ceph/SMART, SDN & Firewall.
+* 🛠️ **[4. Consoles, PBS, Alerts, Widgets & Security](docs/advanced-features.md)** ([FR](docs/fr/advanced-features.md)) — SSH, noVNC/SPICE/xterm.js, SFTP Explorer, PBS, Glance widgets, webhooks, biometric lock.
 
 ---
 
